@@ -1,0 +1,53 @@
+/* Navbar */
+
+.custom-navbar{
+    background: #0A1F44;
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.logo{
+    color: #fff;
+    font-size: 1.6rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo i{
+    color: #FFC107;
+    margin-right: 8px;
+}
+
+.navbar-nav .nav-link{
+    color: white;
+    font-size: 18px;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover{
+    color: #FFC107;
+}
+
+.navbar-toggler{
+    border: none;
+}
+
+.navbar-toggler:focus{
+    box-shadow: none;
+}
+
+/* Mobile */
+
+@media (max-width: 991px){
+
+    .navbar-nav{
+        text-align: center;
+        padding-top: 15px;
+    }
+
+    .navbar-nav .nav-link{
+        margin: 10px 0;
+    }
+
+}
