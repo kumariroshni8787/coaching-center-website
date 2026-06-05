@@ -24,6 +24,7 @@ body {
     padding: 15px 5%;
     position: relative;
 }
+
 .navbar {
     position: sticky;
     top: 0;
@@ -146,6 +147,7 @@ body {
     max-width: 100%;
     height: auto;
 }
+
 .hero {
     display: flex;
     align-items: center;
